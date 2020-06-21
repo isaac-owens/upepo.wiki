@@ -1,6 +1,6 @@
 # Upepo
 
-## Upepo is a webcam controlled meditation app that allows you to play sound healing instruments with your hands
+#### Upepo is a webcam controlled meditation app that allows you to play sound healing instruments with your hands
 
 1. User can give upepo access to their webcam
 
