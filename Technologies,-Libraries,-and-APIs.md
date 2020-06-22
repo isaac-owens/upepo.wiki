@@ -14,4 +14,6 @@
   #### CSS
 ---
 ### Challenges
-  - The switching of the instruments seems like it will take a bit of thinking through as far as attaching the right sounds to the right instrument.   
+  - The switching of the instruments seems like it will take a bit of thinking through as far as attaching the right sounds to the right instrument.  
+  - Figuring out the diffing algorithms
+  - Drawing with canvas since I don't have a lot of experience working with it 
